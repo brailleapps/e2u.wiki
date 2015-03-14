@@ -11,7 +11,7 @@ If you are on Mac OS or Linux, download the zip-file and unzip the application. 
 ## Setup ##
 Before you can emboss PEF-files, you must complete the setup. First select your **Device**. The device was named when the embosser was installed. Next you need to select the **Embosser** make and model. It might be apparent to you given the device name, but the application cannot interpret this information. It is very important that you select the correct embosser make and model, otherwise the application will not be able to correctly emboss your documents. Additional options will be presented when embosser has been selected. Once all required options has been set, you will be able to emboss documents.
 
-![http://e2u.googlecode.com/svn/wiki/images/SetupView.png](http://e2u.googlecode.com/svn/wiki/images/SetupView.png)
+![Setup view](https://raw.githubusercontent.com/wiki/joeha480/e2u/images/SetupView.png)
 
 _Screenshot of Setup view._
 
@@ -22,7 +22,7 @@ To emboss a range of pages, a single volume or multiple copies, click **Show opt
 
 To emboss, click **Emboss now**.
 
-![http://e2u.googlecode.com/svn/wiki/images/MainView.png](http://e2u.googlecode.com/svn/wiki/images/MainView.png)
+![Main view](https://raw.githubusercontent.com/wiki/joeha480/e2u/images/MainView.png)
 
 _Screenshot of Main view._
 
@@ -30,7 +30,7 @@ To see more information about the book, select **About the book** in the **Main*
 ## Open files ##
 To open another file when the application is already started, select the **Open** menu option in the application. Select **Browse file system** in the **Open** view, to navigate to a folder containing PEF-files. Once there, you can click the home icon to set this folder as the root for your PEF-file library (see below).
 
-![http://e2u.googlecode.com/svn/wiki/images/BrowseView.png](http://e2u.googlecode.com/svn/wiki/images/BrowseView.png)
+![Browse view](https://raw.githubusercontent.com/wiki/joeha480/e2u/images/BrowseView.png)
 
 _Screenshot of Browse file system view._
 
@@ -42,6 +42,6 @@ To view the contents of the open PEF-file, select the Preview mode in the bottom
 ### Preview options ###
 To set preview options, such as the character table and fonts use. Select the Preview option in the Setup view.
 
-![http://e2u.googlecode.com/svn/wiki/images/PreviewView.png](http://e2u.googlecode.com/svn/wiki/images/PreviewView.png)
+![Preview view](https://raw.githubusercontent.com/wiki/joeha480/e2u/images/PreviewView.png)
 
 _Screenshot of the Preview setup view._
